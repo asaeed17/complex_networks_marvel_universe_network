@@ -1,0 +1,7 @@
+Role,Character,Degree,Degree Rank,Betweenness,BC Rank,Selection Rationale
+Top Hub,CAPTAIN AMERICA,1905,1,0.061679,2,Highest degree - most connected character
+Top Bridge,SPIDER-MAN/PETER PAR,1737,2,0.072722,1,Highest betweenness - key information broker
+Hub + Bridge,THING/BENJAMIN J. GR,1416,4,0.025756,8,Top 10 in both degree AND betweenness
+Pure Bridge,PUNISHER II/FRANK CA,484,79,0.017803,17,"High betweenness, moderate degree - structural connector"
+Medium Node,MARVEL BOY III/ROBER,18,3471,0.000002,2707,~50th percentile degree (~20 connections)
+Peripheral,24-HOUR MAN/EMMANUEL,5,5922,0.000000,5187,Bottom 25% degree (≤10 connections)

@@ -1,0 +1,6 @@
+Evidence,Finding,Interpretation
+Robustness Ratio (Random AUC / Targeted AUC),2.40x,Marvel is 2.4x more resilient to random than targeted
+Random Failure Tolerance,Network survives 50% random removal before collapse,High tolerance for random failures (scale-free property)
+Targeted Attack Vulnerability,Network collapses after only 24% targeted removal,Extreme vulnerability to hub removal
+Comparison to Random Graph,Marvel is 2.5x more vulnerable to targeted attacks than ER graph,Heterogeneous degree distribution creates vulnerability
+CONCLUSION,CONFIRMED: Marvel exhibits 'Robust-Yet-Fragile' property,Consistent with Albert et al. (2000) predictions for scale-free networks

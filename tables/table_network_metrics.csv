@@ -1,0 +1,5 @@
+Network,Nodes (N),Edges (E),Avg Degree <k>,Max Degree,Clustering (C),Transitivity,Avg Path (L),Diameter,Assortativity (r)
+Marvel Universe,6403,167056,52.18,1905,0.7744,0.1948,2.608,~4,-0.1619
+Erdős-Rényi (Random),6403,166204,51.91,81,0.008,0.008,2.614,~3,0.0018
+Barabási-Albert (Scale-Free),6403,165802,51.79,681,0.0307,0.0294,2.562,~3,-0.0085
+Watts-Strogatz (Small-World),6403,166478,52.0,61,0.5373,0.5355,2.984,~4,-0.0028

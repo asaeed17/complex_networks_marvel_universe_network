@@ -1,0 +1,6 @@
+Removal Level,Random Failure,Hub Attack (Degree),Bridge Attack (Betweenness)
+5% Removed,93.9%,87.0%,85.6%
+10% Removed,87.8%,75.3%,70.4%
+20% Removed,77.4%,53.6%,46.9%
+Critical Threshold (f_c),50.0%,24.0%,22.0%
+AUC (first 30%),0.2339,0.1832,0.1682

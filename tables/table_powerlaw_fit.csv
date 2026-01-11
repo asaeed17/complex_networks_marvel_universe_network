@@ -1,0 +1,7 @@
+Parameter,Value
+Power-law Exponent (γ),1.234
+R² (Goodness of Fit),0.8136
+Standard Error,0.0296
+p-value,6.90e-147
+Minimum Degree for Fit (k_min),10
+Expected Range for Scale-Free,"[2.0, 3.0]"

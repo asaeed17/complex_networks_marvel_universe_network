@@ -1,0 +1,13 @@
+Removal %,Attack Mode,Components,Largest (%),Isolated
+5%,Random,2,95.0%,1
+5%,Degree,181,88.9%,108
+5%,Betweenness,204,87.3%,120
+10%,Random,6,89.9%,4
+10%,Degree,299,79.4%,176
+10%,Betweenness,352,77.1%,199
+15%,Random,11,84.8%,9
+15%,Degree,412,70.0%,246
+15%,Betweenness,508,64.0%,291
+20%,Random,19,79.6%,12
+20%,Degree,550,58.2%,322
+20%,Betweenness,652,51.3%,366

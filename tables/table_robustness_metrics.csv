@@ -1,0 +1,8 @@
+Metric,Network,Random Failure,Targeted Attack
+AUC (Area Under Curve),Marvel Universe,0.4655,0.1941
+AUC (Area Under Curve),Random Graph (ER),0.4796,0.4783
+Critical Threshold f_c (GCC < 50%),Marvel Universe,50.0%,24.0%
+Critical Threshold f_c (GCC < 50%),Random Graph (ER),52.0%,52.0%
+GCC at 5% Removal,Marvel Universe,93.9%,87.0%
+GCC at 10% Removal,Marvel Universe,87.8%,75.3%
+GCC at 20% Removal,Marvel Universe,77.4%,53.6%

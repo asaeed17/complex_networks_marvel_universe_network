@@ -1,0 +1,7 @@
+Role,Character,Degree,Betweenness,New Components,GCC Remaining,GCC Lost
+Top Hub,CAPTAIN AMERICA,1905,0.061679,2,99.88%,0.12%
+Top Bridge,SPIDER-MAN,1737,0.072722,1,99.97%,0.03%
+Hub + Bridge,THING,1416,0.025756,1,99.97%,0.03%
+Pure Bridge,PUNISHER II,484,0.017803,0,99.98%,0.02%
+Medium Node,MARVEL BOY III,18,0.000002,0,99.98%,0.02%
+Peripheral,24-HOUR MAN,5,0.000000,0,99.98%,0.02%

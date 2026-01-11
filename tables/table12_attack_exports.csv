@@ -1,0 +1,5 @@
+GEXF File,Attack Type,Nodes Removed,Remaining Nodes,Remaining Edges,Components
+marvel_after_5pct_hub_attack.gexf,Hub (Degree) - 5%,320,6083,54204,181
+marvel_after_10pct_hub_attack.gexf,Hub (Degree) - 10%,640,5763,34061,299
+marvel_after_5pct_bridge_attack.gexf,Bridge (Betweenness) - 5%,320,6083,57355,206
+marvel_after_10pct_bridge_attack.gexf,Bridge (Betweenness) - 10%,640,5763,35219,362
